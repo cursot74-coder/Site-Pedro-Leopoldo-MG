@@ -1,0 +1,43 @@
+body {
+background-image: url('imagem4.png');
+height: 130vh; 
+background-size: cover; /* faz a imagem cobrir toda a tela */
+background-position: center; /* centraliza a imagem */
+background-repeat: no-repeat; /*Não repetir a imagem de fundo */
+background-size: cover; /* fazer a imagem cobrir o site */
+background-attachment: fixed; /* faz a imagem fica fixa*/
+}
+h1 {
+    color: rgb(12, 12, 12);
+    text-align: center;
+    font-family: sans-serif;
+}
+p {
+    color: rgb(12, 12, 12);
+    font-size: 16px;
+    font-family: sans-serif;
+    text-align: center;
+}
+img {
+    width: 500px;
+    border: 5px solid rgb(206, 206, 228);
+    display: block;
+    margin: 100px auto;
+    border-image:  5px;
+}
+
+h3 {
+    color: rgb(12, 12, 12);
+    text-align: center;
+    font-family: sans-serif;
+}
+h2 {
+    color: rgb(12, 12, 12);
+    text-align: center;
+    font-family: sans-serif;
+    font-size: 15px;
+}
+h4 {
+    text-align: center;
+    font-family: sans-serif;
+}

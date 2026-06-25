@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>📍 Cadastro de Destinos - Pedro Leopoldo MG</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Pedro Leopoldo MG</h1>
+<br>
+
+<nav class="menu">
+    <a href="index.html">🏠 Home</a>
+    <a href="Historia.html">📜 História</a>
+    <a href="Turismo.html">🗺️ Turismo</a>
+    <a href="gastronomia.html">🍽️ Gastronomia</a>
+    <a href="cadastro-destinos.html">📍 Cadastrar Destino</a>
+    <a href="cadastro-clientes.html">👤 Cadastro de Cliente</a>
+    <a href="contato.html">✉️ Contato</a>
+</nav>
+
+<hr>
+
+<div class="form-container">
+    <h2>📍 Cadastro de Destinos Turísticos</h2>
+    <p class="subtitulo">Conhece um ponto turístico, restaurante ou atração de Pedro Leopoldo? Cadastre aqui para que mais visitantes possam descobrir!</p>
+
+    <form id="formDestino" novalidate>
+
+        <label for="nomeDestino">Nome do destino *</label>
+        <input type="text" id="nomeDestino" name="nomeDestino" placeholder="Ex: Lapa Vermelha IV">
+        <span class="erro" id="erroNomeDestino"></span>
+
+        <label for="categoria">Categoria *</label>
+        <select id="categoria" name="categoria">
+            <option value="">Selecione uma categoria</option>
+            <option value="historico">Histórico</option>
+            <option value="natureza">Natureza / Trilhas</option>
+            <option value="gastronomico">Gastronômico</option>
+            <option value="cultural">Cultural / Religioso</option>
+            <option value="lazer">Lazer e Entretenimento</option>
+        </select>
+        <span class="erro" id="erroCategoria"></span>
+
+        <label for="endereco">Endereço completo *</label>
+        <input type="text" id="endereco" name="endereco" placeholder="Rua, número, bairro">
+        <span class="erro" id="erroEndereco"></span>
+
+        <label for="descricao">Descrição *</label>
+        <textarea id="descricao" name="descricao" rows="4" placeholder="Conte um pouco sobre a história e o que o visitante vai encontrar (mínimo 20 caracteres)"></textarea>
+        <span class="erro" id="erroDescricao"></span>
+
+        <label for="telefone">Telefone de contato</label>
+        <input type="tel" id="telefone" name="telefone" placeholder="(31) 99999-9999">
+        <span class="erro" id="erroTelefone"></span>
+
+        <label for="site">Site ou Instagram</label>
+        <input type="text" id="site" name="site" placeholder="https://instagram.com/seuperfil">
+        <span class="erro" id="erroSite"></span>
+
+        <label for="urlFoto">URL de uma foto do local</label>
+        <input type="text" id="urlFoto" name="urlFoto" placeholder="https://exemplo.com/foto.jpg">
+        <span class="erro" id="erroUrlFoto"></span>
+
+        <label for="horario">Horário de funcionamento</label>
+        <input type="text" id="horario" name="horario" placeholder="Ex: Todos os dias, das 8h às 18h">
+
+        <button type="submit">Cadastrar destino</button>
+
+        <p class="sucesso" id="msgSucessoDestino"></p>
+    </form>
+</div>
+
+<br>
+
+<script src="validacoes.js"></script>
+</body>
+</html>

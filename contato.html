@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>✉️ Contato - Pedro Leopoldo MG</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Pedro Leopoldo MG</h1>
+<br>
+
+<nav class="menu">
+    <a href="index.html">🏠 Home</a>
+    <a href="Historia.html">📜 História</a>
+    <a href="Turismo.html">🗺️ Turismo</a>
+    <a href="gastronomia.html">🍽️ Gastronomia</a>
+    <a href="cadastro-destinos.html">📍 Cadastrar Destino</a>
+    <a href="cadastro-clientes.html">👤 Cadastro de Cliente</a>
+    <a href="contato.html">✉️ Contato</a>
+</nav>
+
+<hr>
+
+<div class="form-container">
+    <h2>✉️ Contato</h2>
+    <p class="subtitulo">Tem alguma dúvida ou sugestão sobre o portal? Mande uma mensagem para a gente!</p>
+
+    <form id="formContato" novalidate>
+
+        <label for="nomeContato">Nome *</label>
+        <input type="text" id="nomeContato" name="nomeContato" placeholder="Seu nome">
+        <span class="erro" id="erroNomeContato"></span>
+
+        <label for="emailContato">E-mail *</label>
+        <input type="text" id="emailContato" name="emailContato" placeholder="seuemail@exemplo.com">
+        <span class="erro" id="erroEmailContato"></span>
+
+        <label for="assunto">Assunto</label>
+        <select id="assunto" name="assunto">
+            <option value="duvida">Dúvida</option>
+            <option value="sugestao">Sugestão</option>
+            <option value="elogio">Elogio</option>
+            <option value="reclamacao">Reclamação</option>
+            <option value="outro">Outro</option>
+        </select>
+
+        <label for="mensagem">Mensagem *</label>
+        <textarea id="mensagem" name="mensagem" rows="5" placeholder="Escreva sua mensagem (mínimo 10 caracteres)"></textarea>
+        <span class="erro" id="erroMensagem"></span>
+
+        <button type="submit">Enviar mensagem</button>
+
+        <p class="sucesso" id="msgSucessoContato"></p>
+    </form>
+</div>
+
+<br>
+
+<script src="validacoes.js"></script>
+</body>
+</html>

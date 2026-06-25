@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>👤 Cadastro de Clientes - Pedro Leopoldo MG</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Pedro Leopoldo MG</h1>
+<br>
+
+<nav class="menu">
+    <a href="index.html">🏠 Home</a>
+    <a href="Historia.html">📜 História</a>
+    <a href="Turismo.html">🗺️ Turismo</a>
+    <a href="gastronomia.html">🍽️ Gastronomia</a>
+    <a href="cadastro-destinos.html">📍 Cadastrar Destino</a>
+    <a href="cadastro-clientes.html">👤 Cadastro de Cliente</a>
+    <a href="contato.html">✉️ Contato</a>
+</nav>
+
+<hr>
+
+<div class="form-container">
+    <h2>👤 Cadastro de Clientes</h2>
+    <p class="subtitulo">Crie sua conta para favoritar destinos, deixar avaliações e receber novidades sobre Pedro Leopoldo.</p>
+
+    <form id="formCliente" novalidate>
+
+        <label for="nomeCliente">Nome completo *</label>
+        <input type="text" id="nomeCliente" name="nomeCliente" placeholder="Seu nome completo">
+        <span class="erro" id="erroNomeCliente"></span>
+
+        <label for="email">E-mail *</label>
+        <input type="text" id="email" name="email" placeholder="seuemail@exemplo.com">
+        <span class="erro" id="erroEmail"></span>
+
+        <label for="telefoneCliente">Telefone *</label>
+        <input type="tel" id="telefoneCliente" name="telefoneCliente" placeholder="(31) 99999-9999">
+        <span class="erro" id="erroTelefoneCliente"></span>
+
+        <label for="nascimento">Data de nascimento *</label>
+        <input type="date" id="nascimento" name="nascimento">
+        <span class="erro" id="erroNascimento"></span>
+
+        <label for="cpf">CPF *</label>
+        <input type="text" id="cpf" name="cpf" placeholder="000.000.000-00">
+        <span class="erro" id="erroCpf"></span>
+
+        <label for="senha">Senha *</label>
+        <input type="password" id="senha" name="senha" placeholder="Mínimo 6 caracteres">
+        <span class="erro" id="erroSenha"></span>
+
+        <label for="confirmarSenha">Confirmar senha *</label>
+        <input type="password" id="confirmarSenha" name="confirmarSenha" placeholder="Repita a senha">
+        <span class="erro" id="erroConfirmarSenha"></span>
+
+        <button type="submit">Criar conta</button>
+
+        <p class="sucesso" id="msgSucessoCliente"></p>
+    </form>
+</div>
+
+<br>
+
+<script src="validacoes.js"></script>
+</body>
+</html>

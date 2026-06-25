@@ -1,0 +1,50 @@
+body {
+background-image: url('imagem4.png');
+height: 130vh; 
+background-size: cover; /* faz a imagem cobrir toda a tela */
+background-position: center; /* centraliza a imagem */
+background-repeat: no-repeat; /*Não repetir a imagem de fundo */
+background-size: cover; /* fazer a imagem cobrir o site */
+background-attachment: fixed; /* faz a imagem fica fixa*/
+}
+h1 {
+    color: black;
+    text-align: center;
+    font-family: sans-serif;
+}
+p {
+    color: black;
+    font-size: 16px;
+    font-family: cursive;
+    text-align: center;
+}
+
+img {
+    width: 500px;
+    border: 5px solid rgb(206, 206, 228);
+    display: block;
+    margin: 100px auto;
+
+}
+h2 {
+    color: black;
+    text-align: center;
+    font-family: sans-serif;
+}
+.btn-home {
+    display: inline-block;
+    margin: 20px;
+    padding: 12px 22px;
+    background-color: rgb(90, 70, 40);
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 10px;
+    transition: 0.3s;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.3);
+}
+
+.btn-home:hover {
+    background-color: rgb(25, 245, 5);
+    transform: translateY(-2px);
+}
